@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 5%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #222;
+  backdrop-filter: blur(10px);
+  background-color: rgba(10, 10, 10, 0.8);
+}
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.navbar-logo span {
+  color: #6c63ff;
+}
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+.navbar-links a {
+  text-decoration: none;
+  color: #cccccc;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  position: relative;
+}
+.navbar-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #6c63ff;
+  transition: width 0.3s ease;
+}
+.navbar-links a:hover {
+  color: #ffffff;
+}
+.navbar-links a:hover::after {
+  width: 100%;
+}
+.navbar-links a.active {
+  color: #ffffff;
+}
+.navbar-links a.active::after {
+  width: 100%;
+}
+/* ── Hamburger Button ── */
+.navbar-hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+.navbar-hamburger span {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* ── Mobile Styles ── */
+@media (max-width: 768px) {
+  .navbar-hamburger {
+    display: flex;
+  }
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #0a0a0a;
+    border-top: 1px solid #222;
+    padding: 1rem 0;
+  }
+  .navbar-links__open {
+    display: flex;
+  }
+  .navbar-links li {
+    width: 100%;
+    text-align: center;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid #1a1a1a;
+  }
+  .navbar-links a {
+    font-size: 1.1rem;
+  }
+}

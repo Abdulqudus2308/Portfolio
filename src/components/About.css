@@ -1,0 +1,86 @@
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 5rem 5%;
+  background-color: #111111;
+  gap: 4rem;
+}
+.about-image {
+  flex-shrink: 0;
+}
+.about-image img {
+  width: 350px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 4px solid #6c63ff;
+  box-shadow: 0 0 30px rgba(108, 99, 255, 0.3);
+}
+.about-image img {
+  transition: transform 0.4s ease;
+}
+.about-image img:hover {
+  transform: scale(1.03);
+}
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 550px;
+}
+.about-heading {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+.about-heading span {
+  color: #6c63ff;
+}
+.about-text p {
+  font-size: 1rem;
+  color: #aaaaaa;
+  line-height: 1.9;
+  margin-bottom: 0.5rem;
+}
+.about-text .btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+.about-text .btn-primary {
+  background-color: #6c63ff;
+  color: #ffffff;
+  border: 2px solid #6c63ff;
+}
+.about-text .btn-primary:hover {
+  background-color: transparent;
+  color: #6c63ff;
+}
+
+/* ── Mobile Responsiveness ── */
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+    padding: 4rem 5%;
+    gap: 2.5rem;
+  }
+  .about-image img {
+    width: 250px;
+    height: 300px;
+  }
+  .about-text {
+    align-items: center;
+  }
+  .about-heading {
+    font-size: 2rem;
+  }
+}
