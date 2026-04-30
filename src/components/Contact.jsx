@@ -57,10 +57,10 @@ const Contact = () => {
                         <a href="https://github.com/Abdulqudus2308" target="_blank" rel="noreferrer">
                             <FaGithub />
                         </a>
-                        <a href="https://github.com/Abdulqudus2308" target="_blank" rel="noreferrer">
+                        <a href="https://https://www.linkedin.com/in/sakiru-qudus-ayomide-7498693bb?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noreferrer">
                             <FaLinkedin />
                         </a>
-                        <a href="https://github.com/Abdulqudus2308" target="_blank" rel="noreferrer">
+                        <a href="https://x.com/abdulqudus2308" target="_blank" rel="noreferrer">
                             <FaTwitter />
                         </a>
                     </div>

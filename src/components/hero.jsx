@@ -13,7 +13,7 @@ const Hero = () => {
                 </p>
                 <div className="hero-buttons">
                     <a href="#projects" className="btn btn-primary">View My Work</a>
-                    <a href="/cv.pdf" className="btn btn-secondary">Contact Me</a>
+                    <a href="#contact" className="btn btn-secondary">Contact Me</a>
                 </div>
             </div>
 

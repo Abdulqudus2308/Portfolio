@@ -24,7 +24,7 @@ const About = () => {
                     real problems for people — starting from Africa and reaching the world.
                 </p>
 
-                <a href="/cv.pdf" className="btn btn-primary" download>Download CV</a>
+                <a href="/resume.pdf" className="btn btn-primary" target="_blank" rel="noreferrer">Download my Resume</a>
             </div>
         </section>
     )
